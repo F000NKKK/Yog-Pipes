@@ -388,11 +388,11 @@ dependencies = [
 
 [[package]]
 name = "yog-logging"
-version = "0.3.0"
+version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2998169d5822b2d40f50ef914c5bdbe3723d6511c966c605e80ea840483d7902"
+checksum = "d63c4327bcaa8426e5a76acd81f9d6664060ff7966f5102291a9519348c3c8a3"
 dependencies = [
- "yog-sync 0.4.0",
+ "yog-sync 0.8.0",
 ]
 
 [[package]]
