@@ -431,7 +431,7 @@ version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d63c4327bcaa8426e5a76acd81f9d6664060ff7966f5102291a9519348c3c8a3"
 dependencies = [
- "yog-sync 0.8.0",
+ "yog-sync",
 ]
 
 [[package]]
@@ -440,14 +440,8 @@ version = "0.5.0"
 dependencies = [
  "criterion",
  "yog-logging",
- "yog-sync 0.8.0",
+ "yog-sync",
 ]
-
-[[package]]
-name = "yog-sync"
-version = "0.4.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a4c372e14360eb6d538aaa6e922656edfdb1998110f1f799dc39aff90200b5a9"
 
 [[package]]
 name = "yog-sync"
