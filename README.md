@@ -7,7 +7,7 @@
 ### A transport framework for Yog mods: pipes, networks, routing and delivery
 
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-0.13.0-informational.svg)](yog.toml)
+[![Version](https://img.shields.io/badge/version-0.15.0-informational.svg)](yog.toml)
 [![Exports crate](https://img.shields.io/crates/v/yog_pipes_exports.svg?label=yog_pipes_exports)](https://crates.io/crates/yog_pipes_exports)
 [![Exports license](https://img.shields.io/badge/exports-MIT%20OR%20Apache--2.0-green.svg)](#-license)
 [![Loaders](https://img.shields.io/badge/loaders-Fabric%20%7C%20NeoForge%20%7C%20Forge-8A2BE2.svg)](https://github.com/F000NKKK/Yog-Mod-Loader)
@@ -61,7 +61,7 @@ This writes it into your `yog.toml`:
 
 ```toml
 [dependencies.exports]
-yog-pipes = "0.13"
+yog-pipes = "0.15"
 ```
 
 A pipe is ordinary content: declare the block in a `.yblock` (model,
@@ -197,6 +197,8 @@ in the `yog_pipes_exports` crate. The design in full:
   vanilla blocks).
 
 ## 🔨 Building
+
+[Build, manual installation and macOS recovery guide](docs/build.md).
 
 ```bash
 yog build                  # -> bin/yog-pipes.yog
