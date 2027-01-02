@@ -1,14 +1,15 @@
 [mod]
-id          = "yog-pipes"
-name        = "@res:Strings.mod_name"
-version     = "0.15.0"
+id = "yog-pipes"
+name = "@res:Strings.mod_name"
+version = "0.15.0"
 description = "@res:Strings.mod_description"
-authors     = ["Yog Team"]
-license     = "AGPL-3.0-only"
-edition     = "2024"
+authors = ["Yog Team"]
+license = "AGPL-3.0-only"
+edition = "2024"
 
 [dependencies]
-yog-api = "0.110.1"
+yog-api = "0.110.14"
+yog-kit = "0.21.8"
 # The game-independent engine (core/); the path is relative to the
 # generated obj/.
 yog-pipes-core = { path = "../core" }
